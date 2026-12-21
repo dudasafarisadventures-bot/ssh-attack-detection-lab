@@ -38,7 +38,8 @@ Indicator 5 matters most because it can mean the guessing worked. Match events b
 
 Log evidence
 
-�
+![Failed and Invalid SSH Attempts](detection1.jpg)
+![Accepted SSH Logins](det2.jpg)
 
 SSH log evidence
 
